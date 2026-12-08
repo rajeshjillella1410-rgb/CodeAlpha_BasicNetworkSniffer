@@ -1,0 +1,8 @@
+{
+  "name": "CodeAlpha Packet Analyzer",
+  "description": "Windows 11 desktop network packet analyzer built with Python, PySide6, Scapy, Npcap, and PyInstaller by Rajesh Jillella for CodeAlpha Cyber Security Internship Task 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
