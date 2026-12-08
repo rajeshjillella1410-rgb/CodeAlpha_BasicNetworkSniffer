@@ -1,0 +1,11 @@
+.venv/
+.venv-build*/
+__pycache__/
+build/
+dist/
+.env
+.env.*
+!.env.example
+*.pcap
+*.pcapng
+!samples/loopback_demo.pcap
